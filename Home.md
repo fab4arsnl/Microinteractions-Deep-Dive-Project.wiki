@@ -1,0 +1,172 @@
+## Welcome to the Microinteractions Wiki!
+In this Wiki you will find extensive documentation regarding best practices for using Microinteractions. Adopting these practices in your next website or app design will help to provide a better user experience and can help drive more user engagement. 
+
+## What is a Microinteraction?
+A microinteraction is a contained product moment that revolves around a single use case. Microinteractions enable even the simplest interactions to be more pleasing and technology to be better able to connect with us on a human level.
+
+Microinteractions are made of of four components:   
+1. Trigger  
+2. Rules   
+3. Feedback   
+4. Loops & Modes   
+
+In the following sections we will examine each in detail and discuss best practices for you as the designer in order to more fully integrate microinteractions into your next design. 
+
+## Triggers
+The first component of a successful microinteraction is the trigger. The trigger is a visual cue or impetus that initiates the microinteraction. For example, in an email interface if you want a user to be able to compose a new message, a trigger might be a compose button prominently displayed. This would indicate to the user that if they want to start an email, they should click the button. The act of the user clicking the button then initiates the microinteraction._ (2) _ 
+
+In practice, the trigger for a Microinteraction should be obvious to the user. If not, it’s less likely the interaction will occur at all. For example, a big, blue call-to-action button would be a far superior trigger than a simple text link. _(1)_  
+
+It’s important to ensure the visual cue for the user to trigger the microinteraction fits the theme of the site or app and doesn’t stand out in an awkward way. The entire microinteraction should feel natural, as if native to the page and something that should obviously occur. This starts with ensuring the trigger, while obvious, also fits in nicely in the context of the site or app.  _(1)_  
+
+There should be a fast response time for launching the microinteraction; ideally within 0.1 seconds. This lets the user maintain a sense of control and not feel as though they need to constantly re-click in order to make the interaction happen. This same principle applies when a user is clicking on the same thing to cancel an action. That cancellation should be almost immediate or else the user will begin to feel less control over the interface. _(1)_   
+
+If possible, set some system triggers. These are triggers which do not require the user to do anything in order to launch a microinteraction. In the physical space, for example, the Next thermostat can turn itself on when someone gets near it. Most phones have this same type of feature where the screen turns itself off when the user is talking on the phone and hold the screen close to their face (this is done to prevent the user from accidentally interacting with the screen while they’re talking). 3 Websites can use the same type of triggers if done cleverly. For example, certain job posting websites are setup to detect if the same user is visiting the page again. If one user visits the page a few times, a message appears saying something like “Hey there! We couldn’t help but notice that you’ve visited this page a few times. It looks like you’re really thinking about working here, huh? Give it a shot and apply already!”  _(4)_  
+
+## Rules
+Rules are the parameters the microinteraction follows — basically, what it does. Whether blatant or subtle, microinteractions can guide users in how to work the system._(1)_
+
+* Stay consistent with users’ mental models, and make them easy to understand and aligned with how most users work. The user’s mental model should match up with the conceptual model that the rules create. If this is broken, users will feel confused and frustrated. _(2)_
+* Rules govern how the microinteraction can be used (“played”). It is a simplified, nontechnical model of how the microinteraction operates. _(2)_
+* The most important part of the rules is the goal. Before designing the rules, you need to determine in the simplest, clearest terms what the goal of the microinteraction is. _(2)_
+* The best goals are: Understandable (I know why I’m doing this) and achievable (I know I can do this). _(2)_
+* The goal is not just a step in the process. The more the microinteraction is focused on the goal rather than the steps, the more successful the microinteraction is likely to be. _(2)_
+The goal is the engine of the rules; everything must be in service toward it. _(2)_
+Purpose of rules is to limit the user actions and make the microinteraction feel intuitive. Users shouldn’t feel like they have to follow or memorize a strict set of instructions to achieve the goal. _(2)_
+Rules should gently guide users through the “interaction” of the microinteraction. _(2)_
+Rules determine: _(2)_
+How the microinteraction responds to the trigger being activated. What happens when the icon is clicked?
+What control the user has (if any) over a microinteraction in a process. Can the user cancel a download, change the volume, or manually initiate what is usually an automatic process like checking for email?
+The sequence in which actions take place and the timing thereof. For example, before the Search button becomes active, users have to enter text into the search field.
+What data is being used and from where. Does the microinteraction rely on geolocation? The weather? The time of day? A stock price? And if so, where is this information coming from? 
+The configuration and parameters of any algorithms. While the rules in their entirety can be thought of algorithmically, often certain parts of a microinteraction are driven by algorithms.
+What feedback is delivered and when. The rules could indicate which “steps” should get feedback and which operate behind the scenes.
+What mode the microinteraction is in. A mode is a fork in the rules that, when possible, should be avoided. But sometimes it’s necessary. For example, in many weather apps, entering the cities you want to know the weather for is a separate entry mode from the default mode of viewing the weather.
+If the microinteraction repeats and how often. Is the microinteraction a one-time activity, or does it loop?
+What happens when the microinteraction ends. Does the microinteraction switch to another microinteraction? Does it vanish? Or does it never end?
+Rules affect user experience by determining what happens and in what order. _(2)_
+Designing rules: _(2)_
+To start, first write down all the general rules you already know
+These are usually the main actions the microinteraction has to perform, in order.
+As you continue designing, nuance gets added to the rules
+Creating a visualized diagram of how rules work through a logic diagram can be beneficial. Example
+A rules diagram can help you see rules in a visual way, which can allow you to notice where actions get (overly) complex. It can also show errors in logic that might be hidden by text alone.
+It can be helpful to think of your entire microinteraction as a sentence—verbs are the actions that user can engage in, while the nouns are the objects that enable those actions
+Every piece of UI chrome, every form element, every control, every LED—is a noun with characteristics and states. Rules define what those characteristics and states are.
+Example: A simple drop-down menu has two states: open and closed. When opened, it reveals its options.
+Verbs also have characteristics, like how fast something is accomplished and how long an action takes.
+Every noun in the microinteraction should be unique. If you have two of the same nouns, consider combining them. 
+Make sure that any two (or more) nouns that look the same also behave the same. 
+Objects that behave differently should look differently.
+The best, most elegant microinteractions are often those that allow users a variety of verbs with the fewest possible nouns.
+Define the states of the microinteraction.
+Does your microinteraction have any business, environmental, or technical constraints?
+What do you know about the user already? Don’t start from zero. What do you know about the user and the context?
+How will your microinteraction help you collect the information about user behavior?
+Designers should be cognizant of privacy
+How can designers then use this information (context and behavioral patterns) to enhance the microinteraction?
+Keep in mind Tesler’s Law of the Conservation of Complexity when designing rules.
+Figure out where the complexity lies, then decide which parts of that the user might like to have, and when in the overall process. Then if control is absolutely necessary, provide it at that time.
+Know the likely next step a user is about to take so that you can emphasize it, and perform or present that step automatically. This helps link microinteractions together.
+Set default decisions, which should be the action that most people do most of the time
+But when giving users options, make sure those options are meaningful
+Ask yourself: Is giving this choice to a user going to make the experience more interesting, valuable, or pleasurable? If not, leave options out.
+Avoid Edge cases
+Does your microinteraction have a place for manual user input?
+Which controls are these? And where do they manifest?
+Does your design have redundant controls? If so, create shortcuts.
+Make sure your rules have error prevention.
+Provide microcopy
+Does your microinteraction need to use algorithms?
+Microinteractions with defined, discrete steps and that are not done often (or only once) should a screen for each step of the rules. _(2)_
+Otherwise, keep the rules and steps within a single page. If you do this, the microinteraction would be disruptive and unnecessarily break up the flow of the activity.
+It’s much better to make use of state changes instead.
+Using progressive disclosure to reveal only what is necessary at that moment to make a decision or manipulate a control without loading an entirely new screen.
+Any object the user can interact with can have (at least) 3 states: _(2)_
+An invitation/default state. This is when the user first finds the object. This is also where pre populated data can be deployed.
+Activated State. What is the object doing while the user is interacting with it?
+Updated State. What happens when the user stops interacting with the object?
+The states give feedback and conveys information to the user about what is happening—even if what is happening is nothing. _(2)_
+Rules have business, environmental, and technical constraints: _(2)_
+What input and output methods are available? Is there a keyboard? Speaker?
+What is the type or range of any input. For example, the number of characters allowed in a password, or a maximum volume a user can turn the sound up to.
+What is expensive. Not just what costs money (such as access to certain data services), but also what is expensive from a resource standpoint. Perhaps doing a call to the server every 10 seconds would be a massive hit to the server load and drain the device battery too quickly.
+What kind of data is available. What can be collected from sensors? What services/APIs can we access to get information about location, news, weather, time, etc.
+What kind of data can be collected. What personal (behavioral) data can be collected and used?
+Don’t start from zero. What do you know about the user and the context? (What time of day are they using the microinteraction? What platform/device is being used? Etc.)  _(2)_
+Collecting information about user behavior should be an issue from a system resources POV. _(2)_
+Even low-powered appliances have enough memory and processing power to do this. It’s just about whether or not HR (developers) can be convinced it’s worthwhile.
+Designers should be cognizant of privacy; if the microinteraction deals with sensitive subject matter, reconsider collecting personal info. Does the info the microinteraction collect can be used to embarrass, shame, or endanger the user?
+If not, these data can be valuable. The user does X at 10:00 everyday, so when the microinteraction is triggered at that time, offer her X.
+Use the context and previous behavior (if any) to predict and enhance the microinteraction _(2)_
+For example, by collecting behavioral data, you might discover that power users could employ an invisible trigger to get them to a certain point in the rules.
+Tesler’s Law of the Conservation of Complexity - All activities have an inherent complexity; there is a point beyond which you cannot simplify a process any further. _(2)_
+The only question then becomes what to do with that complexity. 
+Either the system handles it and thus removes control from the user, or else the user handles it, pushing more decisions—yet more control—onto the user.
+It’s better to have the microinteractions handle most of the decision making
+If any of these are in your microinteractions, have the system handle it: _(2)_
+Rapidly performing computation and calculations
+Doing multiple tasks simultaneously
+Unfailingly remembering things
+Detecting complicated patterns
+Searching through large data sets for particular item(s)
+The more options you give a user, the more rules a microinteraction has to have _(2)_
+Fewer rules make for better, more understandable microinteractions.
+Limit user options
+Microinteractions do one thing well, so ideally the user would have no options, just smart defaults throughout the entire microinteraction
+Emphasize (or perform automatically) the next action the user is most likely to take _(2)_
+Have one major option. If you have many, it’s likely that the change puts the microinteraction into a different mode _(2)_
+The most prominent default should be the action that most people do most of the time _(2)_
+When you have a default decision for the user, there should be some indication of what that decision is. Make it visually prominent 
+When giving users options, be smart with how you present choices as they can affect what is chosen. 
+Serial Position Effect
+Highlighting
+Progressive Disclosure
+Modularity
+Readability
+Meaningful choices affect how the user achieves the goal of the microinteraction—or even what the goal is _(2)_
+Example: Signing in via Facebook or to enter a username/password
+Non Meaningful choices are those that don’t affect the outcome no matter what is chosen
+Edge cases are those challenging-to-resolve problems that occur only occasionally _(2)_These can be moved by the elimination of choices 
+These can cause your microinteraction to warp so that you’re designing to accommodate unusual use cases, not the most common
+Revise rules so that these are impossible to occur
+With controls, the choice is between operational simplicity & perceived simplicity _(2)_
+Operational simplicity gives every command its own control. Such as adjusting the volume in three states: louder, quieter, and muted—with a single button for each state.
+Perceived simplicity is when a single control does multiple actions. Such as adjusting volume through a slider or scroll-wheel.
+Microinteractions that will be done repeatedly should be perceived simplicity, unless it’s an action that needs to be done quickly and with no chance of error.
+Text fields should be forgiving of what is placed in them and assume that the text could be coming from any number of places. _(2)_
+Text fields need requisite variety—the ability to survive under varied conditions
+This usually means “fixing” input behind the scenes in code so that all the varied inputs conform to the format that the code/database needs. (123) 456-7890 or 123-456-7890
+If your microinteraction has redundant controls, offer shortcuts to those that use your system most frequently _(2)_
+Poka-Yoke Principle (“mistake proofing”)—Products and processes should be designed so that it’s impossible for users to commit an error because the product.process simply won’t allow one. _(2)_
+Design your microinteractions so that the rules don’t allow for mistakes to be made.
+Reduce user control and input, but for microinteractions, reducing choice is seldom a bad practice
+Microcopy—labels, instructions, and other tiny pieces of text—is part of understanding the rules _(2)_
+Microcopy is a kind of feedback or feedforward
+Facebook’s Like “button” is based entirely on the world Like in blue text.
+A system trigger could cause an essential piece of microcopy to appear when it would be most helpful.
+On a store’s contact page, a “Sorry, we’re closed” message could appear beside the phone number during off hours.
+Avoid labels that could be misinterpreted.
+Best place for most labels is above what’s going to be manipulated. The second best place is on or in the object to be manipulated
+Not good practice to put a text form label inside of the text form. When it disappears (such as when a user clicks on it), the user can forget what the field is for.
+Instructional copy for microinteraction is unnecessary _(2)_
+Keep it short and simple
+Never use instructional copy when a label will suffice 
+Make sure instructional copy matches the control exactly. Don’t have the instructions read, “Add items to your shopping cart,” then have the button say, Purchase objects instead of Add Items.
+Boolean Logic - three basic operations: AND, OR, and NOT. _(2)_
+Algorithms help make your microinteractions seem more fluid
+It can be helpful to know what data/variables are being acted upon in an algorithm, so that they can manually adjust them if possible
+4 main parts to any algorithm _(2)_
+Sequence. What are the steps in the process? What item comes before what? Are there any conditionals, where an action is dependent on a particular condition?
+Decisions. These are usually in the form of if … then statements.
+Repetitions. How does the algorithm loop?
+Variables. Containers for the data that powers algorithms. Defining these will allow you to tweak the algorithm without having to rewrite it entirely.
+
+
+## Feedback
+
+## Loops & Modes
+
+## Examples
+
+## References

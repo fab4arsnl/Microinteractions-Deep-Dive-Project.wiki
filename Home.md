@@ -192,5 +192,52 @@ Finally, good feedback in a microinteraction will always let the user know when 
 ## Loops & Modes
 
 ## Examples
+### Example 1
+![](http://netdna.webdesignerdepot.com/uploads7/7-secrets-for-enhancing-ux-with-micro-interactions/004b.gif)   
+**Trigger** — The triggers in this app example are varied. There is a hamburger menu, button icons to move between different sections, day selectors to see previous days’ activities, and the user can also grab the interface itself and move it down to see more information. This microinteraction shows a good example of a trigger that fits in well with the rest of the design scheme. None of the triggers seem out of place and they are not intrusive or otherwise annoying to the user. The microinteractions also begin immediately when the trigger begins, another solid example of good design in this microinteraction.  
+
+**Rule** — When the user drags the Dashboard screen up:  
+* The watch icon in the navigation bar slides right
+* The hamburger menu icon fades and transitions into a back arrow
+* The set of icons underneath the navigation bar scrunches up while fading away
+* The circular progress bar for the number of step data scrunches up while fading away. 
+* The heart rate and BPM information moves downward and fades away
+* The Step bar graph slides up
+* A grey element with a number in it on the right side of the screen fades in and moves up along with the Step bar graph
+* The Walking and Running data moves up
+* The timing in this transition happens at the same time
+* The number and chart data that is being displayed is for the day that is in blue in the Day timeline.   
+
+When the user drags the Day timeline to the right:
+* The highlighted blue state of the original day changes to the day the user has landed on from swiping right. The designer gave the user the choice to view data from other dates, and is implementing the highlighting design principle.
+* When the user slowly swipes the Day timeline, the numerical data fades in and out. But the charts and graphs move right as the user swipes right (and moves left as the user swipes left)
+* When the user taps the right-pointing arrow in the timeline, the numerical data quickly changes its number, and the charts and graphics quickly move right.
+* When tapping the right arrow in the Day timeline, it brings the user to its current day.
+
+**Feedback** — This app does a great job of offering feedback to the user. Each microinteraction rule is shown to the user through the use of a simple animation, leaving the user with no doubt that the action they attempted to perform was actually carried out successfully by the app. The animations are also all very simple and natural. They follow basic interaction design guidelines and are not obtrusive.  
+
+The feedback is likely to withstand the test of time because none of the animations are annoying or cumbersome. It’s important that the feedback in this example doesn’t last so long that the user feels as though they’re waiting for the app to respond to their interactions. Perhaps, though, the element of feedback that is best implemented here is that of using existing visual elements for animations rather than inventing new ones. Swiping down on the screen, for example, shows more information about the steps that were taken, but it does this by expanding and supplementing the existing display of the steps counter. The microinteraction doesn’t replace everything on the screen, but rather takes what is already present and morphs it into something new. These types of microinteractions are those that will feel the most natural and pleasing to the user, as they give the users a sense that their expectations are being satisfied and they are in total control of the app.   
+
+**Loops and Modes** — This has a closed long loop. Most likely the app is using a built-in pedometer in the phone to track the user’s steps. It has a feedback mechanism (displaying the number of steps you’ve taken), and is self-adjusting (the numerical data will update as you walk more). This is also a conditioned-controlled loop where certain data is displayed once you tap scroll up in the Dashboard page. This condition changes once you scroll down in the Steps page.   
+
+### Example 2
+![](http://www.youngerous.com/uploads/2/5/2/1/25213133/5215246_orig.gif)  
+**Trigger** — This microinteraction shows an excellent example of a trigger being obvious and immediately launching into the animation. The trigger in this case is either the x or the checkmark button. Both buttons serve as a call to action in relation to the text that is being displayed on the screen. They invite the user to interact with the app and launch a microinteraction, and both are self-explanatory to those who frequently interact with electronic devices. Besides being a great example of an obvious trigger, this is also a good example of a trigger that doesn’t make the user wait around. The microinteraction begins nearly instantaneously when the button is tapped, and this lets the user know that they have successfully performed the intended action.   
+
+**Rules** — The invite screen first displays the invitation. Location, time and more information fades down a few milliseconds after the user comes to the invite screen. The Default State of the Saved button is a button that is the same color as the background color with a white outline, and a white check icon. The Activated State of this button is a little white round element that is animated to slide within the shape of the button (circle), which the button then fades to all white and the white check icon fades into the same color as the background. The button’s Updated State is a faded in all-white screen that fades in “saved” in purple.  
+
+**Feedback** — In this case the feedback does an excellent job of letting the user know that their interaction with the app has been successful. Once a button is tapped and the small white element begins to animate, it does so in a sort of “loading” motion, showing the user that the tap of the button was successful and the application is processing their request. In just a moment the button turns white and the screen fades to white, letting the user know that the action was successful. The feedback in this case is simple, matches the existing visual language of the page, is not likely to become annoying or cumbersome with repeated use, and shows the user exactly what’s happening so they can feel in control of the app. Also, this microinteraction does a fantastic job of letting the user know that their intended action was successfully completed. In short, this is a great example of user feedback.   
+
+**Loops and Modes** — This has an open conditioned-controlled loop. If the condition (tapping the save button) is met, the conditions (the information on the screen) changes.  
+
+### Example 3
+![](http://www.androidpolice.com/wp-content/uploads/2015/07/nexus2cee_5710.gif)
+**Trigger** — In this example, the microinteraction is triggered by the user choosing one of the available popular character bubbles. Because the images are in a grid and the user is moving through a menu, it becomes evident to the user that the images can be touched in order to enter the category. This is a good example of a trigger that is obvious, begins the microinteraction immediately, and is consistent with the overall design scheme of the rest of the application. The trigger doesn’t feel out of place, and when the microinteraction begins, it seems only natural that it should be happening as it is.   
+
+**Rules** — This example uses progressive disclosure as the user is given options (popular characters). Once the user has selected their character by tapping on the character’s image, the user is presented with further information on that specific character. Alongside, once the user taps on a character, that specific character’s image icon eases a transition that moves it from its location in the Popular Characters page to the top center of the page. The navigation bar also expands and fades into a larger header image where an image will slowly fade in. The rest of the popular characters’ image and text will fade away before the more detailed information appears. Once on the Character page, tapping the back left arrow will take the user back to the Popular Characters page.  
+
+**Feedback** — The feedback in this example is a great example of a pleasing interaction. When the user taps one of the popular character bubbles, the image moves out of its place and up the page, the rest of the page fades away, and once the character image has nearly settled into its new location a burst of color extends outward from the image, seems to fill the background, and the new page fades into view. This feedback lets the user know their tap had the desired effect, but more importantly it is pleasing and visually interesting. The interaction is one that the user may engage in simply to see the microinteraction occur again. 
+
+**Loops and Modes** — This example has a count-controlled loop. Whenever the user taps on a specific character (condition) they will consistently be presented a page that has more information on that specific character (repeat). This open loop just executes and end, and is not self-adjusting. When the user taps on a specific character (execute), it brings them to the page for further detail on that specific character (ends).  
 
 ## References

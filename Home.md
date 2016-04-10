@@ -164,6 +164,30 @@ Variables. Containers for the data that powers algorithms. Defining these will a
 
 
 ## Feedback
+Feedback is the step where the user gets verification that the microinteraction has engaged. Since rules are invisible to the user, the feedback is what lets them know that things are happening and they’ve successfully engaged with the interface. Good feedback should feel natural and should flow in a very human way. _(2)_  
+
+Good feedback keeps the user informed of what’s happening. This is to help the user maintain a sense of control, which is vital to successful microinteractions. An example of a microinteraction giving good feedback is the loading bar that shows up in the browser when a website is being loaded, or one that shows up when a file is being uploaded to a website. This lets the user know that they have successfully used the trigger to begin an action and will cut down on needless re-clicks of the trigger. _(1)_  
+
+Use a single, unified theme for the microinteraction that fits the theme of the page. As with triggers, when microinteractions fit page or app’s visual theme they will feel more natural and enable the user to become more connected with the page. For example, feedback where an item jumps around in a comical fashion after being clicked on a website covering a somber topic would feel out of place and perhaps even irritate the user. The mood, tone, and visual theme of the page must be considered when designing feedback for microinteractions.  
+
+The best feedback uses what’s already available on the page rather than inventing new visuals. Using existing elements not only helps the microinteraction feel more natural, but also ties it more effectively into the established visual theme. For example, the website for the movie _Amy_ ([http://www.amy-movie.com/](http://www.amy-movie.com/)) features microinteractions when the user moves between different sections of the site. These microinteractions are build from existing page elements. For example, when viewing the site’s menu to move between different pages, a pink underline follows the user’s mouse and moves from page title to page title as the user hovers. When the user clicks on a page title, the line shrinks to nothingness before the menu literally falls away and the new page appears. This moving pink line fits the theme of the site and also gives the user great feedback by letting them know that their actions are having the desired effect.  
+
+It’s important for the microinteraction to have a human quality to it rather than a mechanical one. Feedback, after all, is provided exclusively for a user’s benefit, and so it should appeal to them in some way. A great way to accomplish this is to deliver feedback that is visually interesting and even pleasing to the user. 
+
+* One example of this is from an app interface. (This same effect can also be found online on several websites.) 
+![Arrow Navigation Gif](https://lh6.googleusercontent.com/-E5GBArS81o4/VNc9w3AvU9I/AAAAAAAABMU/GlW4bFs0abg/s668/arrow_navigation.gif)  
+In this example, a hamburger menu is tapped and the menu icon twirls around and  literally morphs into a back arrow. The feedback effect does the job of letting the user know they have successfully interacted with the menu, but does so in an unexpectedly pleasing manner. It’s a microinteraction, like the previous example, that the user will want to engage in over and over just to enjoy the animation.  
+
+The feedback should hold up well with repeated use. If the user grows annoyed or otherwise bothered by the microinteraction then it will have failed. Microinteractions, and in particular feedback, should either be invisible or pleasing to the user. If it is neither then the user may become frustrated and go elsewhere.  
+
+One of the best ways to ensure a feedback holds up well through repeated use is by keeping it simple. All microinteractions should be simple occurrences that don’t distract from the overall user experience. Feedback that is overly elaborate can quickly become a macrointeraction, which users can find annoying and time consuming. Keeping the feedback simple will help users stay on task and feel connected by the interface with which they’re interacting.   
+
+Feedback should follow the basic rules of interactions. Disney’s 12 basic principles of animation _(6)_ are a great place to start. These principles were designed to give “the illusion of life”, and when used as part of microinteractions can help give the feedback animation a more human touch. 
+* One of the most important of these principles for transition animations is using natural transition timing. In nature, objects take a bit of time to speed up to maximum velocity, and then also take a bit of time to slow down and stop. Feedback animations should follow this rule in order to appear more natural and add more of a human touch. _(5)_   
+
+The best feedback will always show a transition between state changes. It’s best to show the user that something is happening by letting them watch it occur. Simple animations can go a long way: no need to be overly complicated. Just be sure the feedback shows something in the process of occurring so the user knows that what they attempted to accomplish actually worked. _(5)_   
+
+Finally, good feedback in a microinteraction will always let the user know when the desired action has been completed. A simple checkmark after a progress bar, or a message that appears and lets the user know an action has been completed adds to a user’s sense that they have successfully engaged with the interface in the manner which they intended. _(5)_ 
 
 ## Loops & Modes
 

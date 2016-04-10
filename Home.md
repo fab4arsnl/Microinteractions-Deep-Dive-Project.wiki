@@ -231,7 +231,7 @@ The feedback is likely to withstand the test of time because none of the animati
 **Loops and Modes** — This has an open conditioned-controlled loop. If the condition (tapping the save button) is met, the conditions (the information on the screen) changes.  
 
 ### Example 3
-![](http://www.androidpolice.com/wp-content/uploads/2015/07/nexus2cee_5710.gif)
+![](http://www.androidpolice.com/wp-content/uploads/2015/07/nexus2cee_5710.gif)   
 **Trigger** — In this example, the microinteraction is triggered by the user choosing one of the available popular character bubbles. Because the images are in a grid and the user is moving through a menu, it becomes evident to the user that the images can be touched in order to enter the category. This is a good example of a trigger that is obvious, begins the microinteraction immediately, and is consistent with the overall design scheme of the rest of the application. The trigger doesn’t feel out of place, and when the microinteraction begins, it seems only natural that it should be happening as it is.   
 
 **Rules** — This example uses progressive disclosure as the user is given options (popular characters). Once the user has selected their character by tapping on the character’s image, the user is presented with further information on that specific character. Alongside, once the user taps on a character, that specific character’s image icon eases a transition that moves it from its location in the Popular Characters page to the top center of the page. The navigation bar also expands and fades into a larger header image where an image will slowly fade in. The rest of the popular characters’ image and text will fade away before the more detailed information appears. Once on the Character page, tapping the back left arrow will take the user back to the Popular Characters page.  
@@ -240,4 +240,10 @@ The feedback is likely to withstand the test of time because none of the animati
 
 **Loops and Modes** — This example has a count-controlled loop. Whenever the user taps on a specific character (condition) they will consistently be presented a page that has more information on that specific character (repeat). This open loop just executes and end, and is not self-adjusting. When the user taps on a specific character (execute), it brings them to the page for further detail on that specific character (ends).  
 
-## References
+## References  
+1. [https://studio.uxpin.com/blog/ux-design-best-practices-refined-microinteractions/](https://studio.uxpin.com/blog/ux-design-best-practices-refined-microinteractions/)   
+2. Saffer, D. (2013). _Microinteractions: Designing with Details._ Sebastopol: O'Reilly Media.  
+3. [http://www.lukew.com/ff/entry.asp?1726](http://www.lukew.com/ff/entry.asp?1726)   
+4. [https://econsultancy.com/blog/66008-15-deeply-pleasing-examples-of-mobile-micro-ux/](https://econsultancy.com/blog/66008-15-deeply-pleasing-examples-of-mobile-micro-ux/)  
+5. [http://www.sitepoint.com/7-rules-creating-elegant-ui-interactions/](http://www.sitepoint.com/7-rules-creating-elegant-ui-interactions/)   
+6. [http://www.howdesign.com/web-design-resources-technology/12-basic-principles-animation-motion-design/](http://www.howdesign.com/web-design-resources-technology/12-basic-principles-animation-motion-design/) 

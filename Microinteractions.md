@@ -180,7 +180,55 @@ The best feedback will always show a transition between state changes. It’s be
 
 Finally, good feedback in a microinteraction will always let the user know when the desired action has been completed. A simple checkmark after a progress bar, or a message that appears and lets the user know an action has been completed adds to a user’s sense that they have successfully engaged with the interface in the manner which they intended. _(5)_ 
 
-## Loops & Modes
+## Loops & Modes   
+Loops and modes are considerations about how the microinteraction is reused, including how long it lasts and how it changes for subsequent uses, as well as if the user can change aspects of it in the settings/preferences. Because microinteractions are brief in nature, they must be designed for repeated use. For example, with an elevator, the loop is that the button is recognizable enough that the user will understand the function immediately for different elevators, and that the pushing process is not very difficult. _(1)_  
+
+Modes might be the color of the feedback light, or the typography of the number, all subject to variation. _(1)_ A mode is a fork in the rules, and for microinteractions, should be used very, very sparingly. _(2)_  
+* Most microinteractions should be mode-free, but sometimes they are necessary.  
+* The best reason to have a mode is when there is an infrequent action that would otherwise clutter the microinteractions main purpose.   
+* Modes should only be used when there is a critical but infrequent action that would otherwise disrupt the flow of the microinteraction, such as picking your city to get weather data. _(3)_   
+* _The settings mode is a common example of a mode, where the user specifies something about the microinteraction. You’re not performing the major task, just modifying it._   
+* Modes are separate from the rest of the interaction.  
+* One major reason to avoid modes is because they can cause errors, especially if the mode is just an invisible state the screen is in.   
+* _Turning on the edit mode makes a once-familiar screen into something the user has to relearn. So when an action, such as clicking an item, could do drastically different tasks._   
+
+If your microinteraction has modes, there should be no more than one. Zero if possible. _(2)_ This will help reduce errors and frustration, because it will make it clearer to the user they are in a different mode, not just an unfamiliar state. Use transitions when toggling between mode and the previous (default) mode. This will help indicate to the user that they are going somewhere else to do something specific.   
+
+There are two common variations of modes: _(2)_  
+1. Spring-loaded Modes (Quasimodes)—only active when a physical action, such as pressing a key or holding down a mouse button is occurring. As soon as the action stops, so does the mode. The value of this mode is that the user seldom forgets that they’re in a different mode, because they’re doing something physical to make the mode possible, and it doesn’t require switching to a different screen. The drawback is that it doesn’t work well for actions that take some time to execute or require complex input. It's best used sparingly for microinteractions, and probably mostly on devices and appliances. Spring-loaded modes can also be an invisible trigger that brings users to a microinteraction. Such as autofill. Use these for rapid actions.   
+2. One-off Modes—when a user initiates a mode that lasts for the duration of a single action, then the mode turns off. An example might be double-tapping on text in iOS, which brings up its cut-and-paste features. They disappear after one command has been selected. These modes can be helpful for gestural and voice microinteractions. For example, _“TV! OFF!” “Lights! Dim!” Or one gesture (such as a wave) could trigger the microinteraction, putting it into one-off mode in which another gestural command could be issued._ One-off modes also prevent accidental triggering.   
+
+A loop is a cycle that repeats, usually for a set duration. _(2)_ A successful loop is all about timing, determining the pace and the overall lifespan of the microinteraction. It is something indicated (directly or indirectly) via the rules. _“Get data every 30 seconds” “Run for 3 minutes, then stop.”_   
+
+Styles of Loops include:  
+* _Count-Controlled (For) Loop._ This repeats for a set number of conditions is met. For example, check if there is a network connectivity 10 times before giving an error message.  
+* _Condition-Controlled (While) Loop._ This repeats while a certain set of conditions is met. If the conditions change or end, so does the loop.  
+* _Collection-Controlled Loop._ This loop runs through everything in a set, then stops. For example, for each unread email, add one to the unread counter.  
+* _Infinite Loop._ A loop that begins and never ends until there’s an error or someone shuts it down. These are generally to be avoided, but a microinteraction like turning on a light basically starts an infinite loop: the light doesn’t turn off again until the whole microinteraction is turned off or the light bulb burns out.  
+
+In addition to these styles, there are two overarching varieties of loops: _(2)_  
+* _Open._ These do not respond to feedback; they execute and end. Everyday at 10pm, turn on a light.   
+* _Closed._ These have a feedback mechanism built in and are thus self-adjusting. While the car is running, check the engine noise level and adjust the car stereo volume accordingly.   
+
+Too few cycles in a loop can make the user experience feel rushed or intrusive. Too long a loop can make the experience sluggish and unresponsive _(2)_   
+
+Loops can be used to make sure an action doesn’t go on too long or end a process or even the entire microinteraction. This can be done for security reasons, for instance when a banking site automatically logs you out after a few minutes of inactivity. Use this with care! _(2)_   
+
+Loops can also be used to recognize behavior. _(2)_ If a user has paused at one part of the microinteraction too long, the microinteraction could prompt them with help.  
+
+The most powerful loops are those that take place over long durations and/or are closed loops that adapt over time to behavioral feedback. These are known, unsurprisingly, as Long Loops. _(2)_   
+* They have data, they have memory, and can loop sometimes endlessly.   
+* They allow you to focus on doing an individual task on a longer timescale.  
+* They allow you to extend the microinteraction far beyond a single instance of use.  
+* When a user returns to the microinteraction, ideally there’s some memory of previous use.   
+
+Loops can deliver [The Long Wow](http://adaptivepath.org/ideas/the-long-wow/) — delivering new experiences or features over time instead of all at once, and by doing so, building customer loyalty. _(2)_  
+* It’s about adapting the microinteraction over time so that it feels customized, or even brand-new.  
+* This requires a long loop, perhaps one that lasts the duration of the device the microinteraction is contained in or even beyond, if behavioral data can be stored remotely or transferred to a new device.  
+
+Loops can use progressive disclosure over long periods of time. _(2)_ As users become used to a product, they don’t can be treated as a more skilled user. 
+
+Loops using [progressive reduction](http://layervault.tumblr.com/post/42361566927/progressive-reduction) are where the microinteraction becomes simpler over time, as the user becomes skilled and doesn’t need items such as labels for guidance. _(2)_ Use these with caution: if the user doesn’t engage with the product for a while, the microinteraction might have to become more robust and obvious again. The benefit to users is a cleaner interface, one that rewards and makes use of a user’s familiarity with a product.
 
 ## Examples
 ### Example 1
